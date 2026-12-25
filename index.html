@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nawshin Sultana – CSE Student Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafafb;--card:#fff;--ink:#222026;--mute:#625d69;--accent:#56397a;--deep:#2b2038;--light:#cdbbe3;--soft:#f1eef5;--line:#e5e1ea}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Inter,system-ui,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.2;margin:0}
+h1{font-size:clamp(38px,7vw,60px);letter-spacing:-.025em}
+h2{font-size:26px;margin-bottom:28px}
+h2::after{content:"";display:block;width:40px;height:3px;margin-top:10px;background:var(--accent)}
+h3{font-size:18px}
+.nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px 24px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;font-size:15px}
+.nav a{text-decoration:none;font-weight:500}
+.nav a:hover{color:var(--accent)}
+.nav .name{margin-right:auto;font-weight:700;color:var(--accent)}
+.hero{display:grid;grid-template-columns:1fr 260px;gap:56px;align-items:center;padding:72px 0;background:var(--deep);color:#fff;box-shadow:0 0 0 100vmax var(--deep);clip-path:inset(0 -100vmax)}
+.hero img{width:100%;aspect-ratio:1;object-fit:cover;object-position:top;border-radius:50%;border:3px solid var(--light);padding:6px}
+.lead{font-size:18px;color:#e4deec;margin:18px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:11px 22px;border:1px solid currentColor;border-radius:6px;font-weight:600;text-decoration:none;color:var(--accent);overflow-wrap:anywhere}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.hero .btn{color:#fff}
+.hero .btn.main{background:#fff;border-color:#fff;color:var(--deep)}
+.btn:hover{text-decoration:underline}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;margin-bottom:20px}
+.proj h3{margin-bottom:10px;color:var(--accent)}
+.proj p{margin:0 0 12px}
+#projects{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#projects h2{grid-column:1/-1;margin-bottom:8px}
+#projects .proj{margin:0;display:flex;flex-direction:column}
+#projects .proj:last-child:nth-child(even){grid-column:1/-1}
+#projects .tags{margin-top:auto}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{background:var(--soft);color:var(--accent);border-radius:4px;padding:3px 10px;font-size:13px;font-weight:500}
+.award{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:24px 28px}
+.award h3{color:var(--accent);font-size:22px}
+.award p{margin:8px 0 0}
+.award .meta{color:var(--mute);font-size:14px}
+dl{margin:0;display:grid;grid-template-columns:180px 1fr;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 24px}
+dt,dd{margin:0;padding:12px 0}
+dt{font-weight:600;color:var(--accent)}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+td{padding:14px 16px;border:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:8px}
+#contact{border:0}
+footer{padding:24px 0 40px;color:var(--mute);font-size:14px}
+@media (max-width:720px){
+.hero,#projects,dl{grid-template-columns:1fr}
+.hero{padding:48px 0;gap:28px}
+.hero img{order:-1;width:200px}
+dt{padding-bottom:0}
+dd{padding-top:4px}
+td{padding:10px}
+}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main"><div class="wrap">
+<a class="name" href="#">Nawshin Sultana</a>
+<a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#award">Award</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></nav>
+
+<div class="wrap">
+<header class="hero">
+ <div>
+  <h1>Nawshin Sultana</h1>
+  <p class="lead">Computer Science and Engineering student at Varendra University, researching explainable machine learning for heart disease prediction.</p>
+  <div class="btns">
+   <a class="btn main" href="mailto:nawshinshifa1@gmail.com">Email me</a>
+   <a class="btn" href="https://www.linkedin.com/in/nawshin-sultana-023994457" target="_blank" rel="noopener">LinkedIn</a>
+   <a class="btn" href="#projects">See my projects</a>
+  </div>
+ </div>
+ <img alt="Portrait of Nawshin Sultana" src="photo.jpg">
+</header>
+
+<section id="about">
+ <h2>About</h2>
+ <p>I'm studying B.Sc. in CSE at Varendra University in Rajshahi, Bangladesh. My thesis and research focus on explainable machine learning for heart disease prediction. I have also worked on big data with Hadoop, web development, computer vision with OpenCV, and graphics in C++ and OpenGL.</p>
+ <p>I also have two years of teaching experience, which taught me to break complex topics into clear steps. I'm looking for an internship where I can keep learning and apply these skills to real projects.</p>
+</section>
+
+<section id="education">
+ <h2>Education</h2>
+ <table>
+  <tr><td>B.Sc. in CSE</td><td>Varendra University</td><td>2023 – present</td></tr>
+  <tr><td>H.S.C.</td><td>Varendra College</td><td>2021 · GPA 5.00 / 5.00</td></tr>
+  <tr><td>S.S.C.</td><td>Masjid Mission Academy</td><td>2019 · GPA 4.78 / 5.00</td></tr>
+ </table>
+</section>
+
+<section id="research">
+ <h2>Thesis and research</h2>
+ <div class="proj"><h3>Thesis: Explainable ML for heart disease prediction</h3><div><p>An Explainable Machine Learning Approach for Heart Disease Prediction with Optimization and Comparative Model Analysis. A group thesis for the Project or Thesis with Seminar course (Part I), supervised by Md. Muktar Hossain, Lecturer, Department of CSE, Varendra University.</p><p>So far we have reviewed the literature, prepared the UCI Cleveland dataset (303 records) with a stratified 80/20 split and standard scaling, and compared six models. In the first results Random Forest scored highest at 88.5% accuracy.</p></div><div class="tags"><span class="tag">Explainable AI</span><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">XGBoost</span></div></div>
+ <div class="proj"><h3>Submitted paper: mRMR and genetic algorithm tuning</h3><div><p>Enhancing Classifier Performance for Heart Disease Prediction Using mRMR and Genetic Algorithm Optimization Across Multiple Datasets.</p><p>The paper tests nine classifiers on three public heart disease datasets with the same feature selection and tuning steps. Genetic algorithm tuning did not lower accuracy for any model on any dataset, and the best hold-out accuracy reached 90.2%. It also shows that cross-validation rankings do not always carry over to unseen data.</p></div><div class="tags"><span class="tag">Feature selection</span><span class="tag">Genetic algorithm</span><span class="tag">Ensemble models</span></div></div>
+</section>
+
+<section id="award">
+ <h2>Award</h2>
+ <div class="award">
+  <h3>Best AI Innovation Award</h3>
+  <p>Won with my team, The Hypothesis, in the research segment of LaunchPad AI Hackathon 2026.</p>
+  <p class="meta">16 August 2026, Varendra University. Powered by CSE Applied Computing Club.</p>
+ </div>
+</section>
+
+<section id="projects">
+ <h2>Projects</h2>
+ <div class="proj"><h3>Distributed Word Count with Hadoop</h3><div><p>Big Data Analysis Lab project. I set up a single-node Hadoop 3.5.0 cluster on Ubuntu with HDFS and YARN, stored a personal text file in HDFS, and ran a MapReduce word count on it. The job counted 194 words, 129 of them distinct.</p></div><div class="tags"><span class="tag">Hadoop</span><span class="tag">HDFS</span><span class="tag">MapReduce</span><span class="tag">YARN</span></div></div>
+ <div class="proj"><h3>JPEG Image Compression</h3><div><p>Digital Image Processing Lab project: JPEG compression of a grayscale image using DCT, quantization and Huffman coding.</p></div><div class="tags"><span class="tag">Image processing</span><span class="tag">DCT</span><span class="tag">Huffman coding</span></div></div>
+ <div class="proj"><h3>Fire Fighting Robot</h3><div><p>A semester project: a robot built to detect a fire and put it out. The idea behind it is to tackle small fires early, so that people do not have to get close to the flames.</p></div><div class="tags"><span class="tag">Robotics</span><span class="tag">Electronics</span></div></div>
+ <div class="proj"><h3>E-commerce Website</h3><div><p>A full online shop with separate admin and customer dashboards, user login, and product and order management, connected to a database.</p></div><div class="tags"><span class="tag">Web development</span><span class="tag">Database</span></div></div>
+ <div class="proj"><h3>Signature Recognition System</h3><div><p>A machine learning system that verifies signatures. It extracts features from images with OpenCV and classifies them using supervised learning.</p></div><div class="tags"><span class="tag">Machine learning</span><span class="tag">OpenCV</span></div></div>
+ <div class="proj"><h3>2D Butterfly Simulation</h3><div><p>An animated butterfly drawn from scratch using Bresenham's circle and ellipse algorithms, focused on smooth rendering.</p></div><div class="tags"><span class="tag">C++</span><span class="tag">OpenGL (GLUT)</span></div></div>
+</section>
+
+<section id="skills">
+ <h2>Skills</h2>
+ <dl>
+  <dt>Programming</dt><dd>C, C++, Java, Python, SQL (basic)</dd>
+  <dt>Web</dt><dd>HTML, CSS, PHP, JavaScript (basic)</dd>
+  <dt>Machine learning</dt><dd>Scikit-learn, XGBoost, TensorFlow, Pandas, NumPy, OpenCV, Matplotlib, Google Colab</dd>
+  <dt>Big data</dt><dd>Apache Hadoop, HDFS, MapReduce, YARN</dd>
+  <dt>Electronics</dt><dd>Arduino IDE, Tinkercad, Proteus, Microchip Studio, EMU8086</dd>
+  <dt>Tools</dt><dd>Visual Studio Code, PyCharm, Apache NetBeans, Code::Blocks, VMware, Cisco Packet Tracer, Microsoft Office</dd>
+  <dt>Systems</dt><dd>Windows, Linux (user level)</dd>
+  <dt>Languages</dt><dd>Bangla (native), English (reading, writing, speaking)</dd>
+ </dl>
+</section>
+
+<section id="beyond">
+ <h2>Beyond the classroom</h2>
+ <ul>
+  <li>Taught for 2 years, specializing in simplifying complex topics.</li>
+  <li>Attended the UCICS 2026 conference on computer and information science.</li>
+  <li>Joined a networking seminar on industry connections and communication.</li>
+  <li>Completed a hands-on PCB design workshop.</li>
+ </ul>
+</section>
+
+<section id="contact">
+ <h2>Contact</h2>
+ <p>For internships, projects or collaboration, write to me.</p>
+ <div class="btns">
+  <a class="btn main" href="mailto:nawshinshifa1@gmail.com">nawshinshifa1@gmail.com</a>
+  <a class="btn" href="https://www.linkedin.com/in/nawshin-sultana-023994457" target="_blank" rel="noopener">LinkedIn</a>
+ </div>
+</section>
+<footer>© Nawshin Sultana · Rajshahi, Bangladesh</footer>
+</div>
+</body>
+</html>
